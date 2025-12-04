@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>mario kart animations</title>
+        <style>
+            .sky{
+                height: 200px;
+                background: steelblue;
+            }
+            .grass{
+                height: 100px;
+                background: seagreen;
+            }
+            .road{
+             height: 400px; 
+             background: dimgrey;
+             box-sizing: border-box;
+             border-bottom: 10px solid grey;
+             width: 100%;   
+            }
+            .lines{
+             box-sizing: border-box; 
+             border: 5px dashed #fff; 
+             height: 0px ; 
+             width: 100%;
+             position: absolute;
+             top: 68% ;
+            }
+            .mario{
+               position: absolute;
+                left:0px ;
+                animation-name: drive;
+                animation-duration: 3s;
+                animation-fill-mode: both;
+                animation-iteration-count: infinite;
+                animation-timing-function: linear, jump 0.3s 1.2s ease;
+            }
+            .tuigi{
+                position: absolute;
+                bottom: 1px;
+               left: 0;
+               background-color: blue;
+               animation-name: drive;
+                animation-duration: 5s;
+                animation-fill-mode: both;
+                animation-iteration-count: infinite;
+                 animation-timing-function: linear;
+            }
+            .cloud{
+                position: absolute;
+            }
+             .cloud:nth-child(1){
+                width: 200px;
+                padding: 7px;;   
+                opacity: 0.5;
+                animation: wind 80s linear infinite reverse;
+            }
+        .cloud:nth-child(2){
+            width: 150px;
+            padding: 7px;
+            animation: wind 50s linear infinite reverse;
+        }
+            
+            @keyframes drive{
+            from{transform: translateX(-200px)}
+            to{transform: translateX(1000px)}   
+            }
+            @keyframes wind{
+                from{left: -388px}
+                to{left: 100%}
+                }
+                @keyframes jump{
+                    0%{top: -40px}
+                    50%{ top: -100px}
+                    100%{top: -40px}
+                }
+            
+        </style>
+    </head>
+     <body>
+        <div class="sky">
+         <img class="cloud" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb6jQJ5EolfN4lLrTlzNxFNytZlkfILOqa6A&s">
+         <img class="cloud" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb6jQJ5EolfN4lLrTlzNxFNytZlkfILOqa6A&s">
+        </div>
+        <div class="grass"></div>
+        <div class="road">
+            <div class="lines"></div>
+            <img class="mario" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHhqLRUJ9cJJaiLrPMKJ8RxoN9t6U2ZmS9Iw&s">
+             <img class="tuigi" src="https://imgd.aeplcdn.com/370x208/n/cw/ec/141867/nexon-exterior-right-front-three-quarter-71.jpeg?isig=0&q=80">
+        </div>
+      
+     </body>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>moving car</title>
+        <style>
+          body{
+            position: relative;
+            width: 100%;
+            height: 100%;
+            background: url('https://media.istockphoto.com/id/166006404/photo/trees-and-office-buildings.jpg?s=612x612&w=0&k=20&c=KZOX7jrQVO4uiYAfYe4HfqoaAnjvpz5CLbjgKiqMXuc=');
+            overflow: hidden;
+            background-size: cover;
+            background-position: 0px;
+            background-repeat: no-repeat;
+           animation: bgmove 5s linear infinite;
+          }
+          @keyframes bgmove{
+            0%{
+              background-position: 0px;
+            }
+            100%{
+            background-position:500px ;
+            }
+          }
+          .car{
+            position: absolute;
+           width: 370px;
+           height: 170px; 
+          margin-top: 250px ;
+           animation: car 5s infinite linear;
+           background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW-ZDo6dn0xY3dzUY7oInTwNNjk6ugbnlp-w&s') no-repeat;
+          }
+          @keyframes car{
+            0%{
+              left: -10%;
+            }
+            50%{
+              left: 60%;
+            }
+            100%{
+              left: 100%;
+            }
+          }
+         
+        </style>
+    </head>
+    <body>
+      <div class="car"></div>
+      <div class="tyre"></div>
+      <div class="tyre"></div>
+    </body>

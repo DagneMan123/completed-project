@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>animation</title>
+        <style>
+            body{
+                background-color: purple;
+                text-align: center;
+            }
+           .wrapper{
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+           } 
+           img:hover{
+            transform: rotateZ(360deg) translateX(200px) scale(0.5);
+           }
+           .circle{
+            width: 100px;
+            padding: 50px 0;
+            line-height: 0;
+            margin: 60px auto;
+            background: pink;
+            color: white;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background1s, transform 1s 1s ease ;
+           }
+           .circle:hover{
+            background: seagreen;
+            transform: rotate(360deg);
+           }
+        </style>
+    </head>
+    <body>
+      <div class="wrapper" >
+        <img src="images/g.jpg">
+        <div class="circle">hover me</div>
+      </div> 
+    </body>
+</html>

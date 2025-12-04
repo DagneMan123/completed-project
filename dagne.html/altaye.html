@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>dagne wabesite</title>
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+        <style>
+            body{
+                margin: 0;
+                background-size: cover;
+                justify-content: center;
+                background-position: center;
+                background-repeat: no-repeat;
+                display: flex;
+                min-height: 100px;
+                 background-image: url(images/banner.png);
+                 background-color: gray;
+                 }
+            
+            .wrapper{
+                background-color: seagreen;
+                
+                color: white;
+                width: 420px;
+                margin-top: 100px;
+                border-radius: 12px;
+                padding: 30px 40px;
+            }
+            .wrapper h1{
+                font-size: 36px;
+                text-align: center;
+            }
+            .wrapper .input-box{
+                height: 20px;
+                width: 100%;
+                margin: 30px 0;
+                position: relative;
+            }
+            .input-box input{
+                width: 95%;
+                height: 100%;
+                background: transparent;
+                border: none;
+                outline: none;
+                border: 2px solid rgba(255, 255, 255, .2);
+                border-radius: 40px;
+                font-size: 16px;
+                color: #fff;
+                padding: 8px;
+            }
+            .input-box input::placeholder{
+                color:  #fff;
+            }
+        .input-box i{
+             position: absolute;
+            right: 30px;
+            font-size: 15px;
+            top: 50%;
+        }
+       .remember-forgot{
+        justify-content: space-between;
+        margin: -15px 0 15px; 
+        display: flex;
+        font-size: 15px;
+        margin-top: auto;
+       }
+        
+        .remember-forgot label input{
+            accent-color: #fff;
+            margin-right: 3px;
+        }
+        .remember-forgot a{
+            color: #fff;
+            text-decoration: none;
+        }
+        .remember-forgot a:hover{
+            text-decoration: underline;
+        }
+        .wrapper .btn{
+            width: 100%;
+            height: 45px;
+            background: #fff;
+            border: none;
+            outline: none;
+            border-radius: 40px;
+            box-shadow: 0 0 10px rgb(0,0,0,.1);
+            cursor:pointer ;
+            font-size: 16px;
+            color:#333 ;
+            
+        }
+        .wrapper .register-link{
+            font-size: 15px;
+            text-align: center;
+            margin-top: 20px 0 15px;
+        }
+        .register-link p a{
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .register-link p a:hover{
+            text-decoration: underline;
+        }
+        </style>
+    </head>
+    <body>
+        <div class="wrapper">
+            <form action="#">
+                <h1>login</h1>
+                <div class="input-box">
+                    <input type="text" placeholder="username">
+                    <i class='bx bxs-user'></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" placeholder="password" required>
+                    <i class='bx bxs-lock-alt'  ></i>
+                </div>
+               <div class="remember-forgot">
+                <label> <input type="checkbox"> remember me</label>
+                <a href="#">forgot password</a>
+                </div>
+                <button type="submit" class="btn"> login</button>
+                <div class="register-link">
+                    <P>dont have an account? <a href="#"> register</a></P>
+                </div>
+            </form>
+        </div>
+    </body>
+
+</html

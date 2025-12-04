@@ -1,0 +1,36 @@
+a{
+    background-color: #456;
+    color: white;
+    text-align: center;
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+}
+a:hover{
+    background-color: red;
+}
+#active{
+    background-color: lightseagreen;
+
+}
+#welcome{
+    color: #456;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+table{
+    width: 40%;
+    margin-left: 400px;
+    background-color: aliceblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+table tr:nth-child(even){
+background: gray;
+
+}
+th{
+    color: green;
+    font-size: 20px;
+    font-weight: 600;
+}

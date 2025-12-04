@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete User Profile Form</title>
+</head>
+<body>
+    <header>
+        <h1>User Profile Registration</h1>
+        <p>Complete your profile with accurate information</p>
+    </header>
+
+    <main>
+        <form 
+            accept-charset="UTF-8"
+            action="/api/profile/submit"
+            autocomplete="on"
+            enctype="multipart/form-data"
+            method="POST"
+            name="userProfileForm"
+            novalidate
+            rel="noopener"
+            target="_self"
+            id="profileForm"
+        >
+            <!-- Personal Information Section -->
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <div>
+                    <label for="userFullName">Full Name *</label>
+                    <input type="text" id="userFullName" name="userFullName" required>
+                </div>
+
+                <div>
+                    <label for="userEmail">Email Address *</label>
+                    <input type="email" id="userEmail" name="userEmail" required>
+                </div>
+
+                <div>
+                    <label for="userPhone">Phone Number</label>
+                    <input type="tel" id="userPhone" name="userPhone">
+                </div>
+
+                <div>
+                    <label for="userWebsite">Personal Website</label>
+                    <input type="url" id="userWebsite" name="userWebsite">
+                </div>
+
+                <div>
+                    <label for="userPassword">Password *</label>
+                    <input type="password" id="userPassword" name="userPassword" required minlength="8">
+                </div>
+            </fieldset>
+
+            <!-- Date & Time Information -->
+            <fieldset>
+                <legend>Date & Time Information</legend>
+                
+                <div>
+                    <label for="userBirthdate">Birth Date</label>
+                    <input type="date" id="userBirthdate" name="userBirthdate">
+                </div>
+
+                <div>
+                    <label for="userAnniversary">Anniversary Month</label>
+                    <input type="month" id="userAnniversary" name="userAnniversary">
+                </div>
+
+                <div>
+                    <label for="userVacation">Preferred Vacation Week</label>
+                    <input type="week" id="userVacation" name="userVacation">
+                </div>
+
+                <div>
+                    <label for="userMeetingTime">Next Available Meeting</label>
+                    <input type="datetime-local" id="userMeetingTime" name="userMeetingTime">
+                </div>
+
+                <div>
+                    <label for="userDailyTime">Daily Available Time</label>
+                    <input type="time" id="userDailyTime" name="userDailyTime">
+                </div>
+            </fieldset>
+
+            <!-- Preferences & Settings -->
+            <fieldset>
+                <legend>Preferences & Settings</legend>
+                
+                <div>
+                    <label for="userAge">Age</label>
+                    <input type="number" id="userAge" name="userAge" min="18" max="100">
+                </div>
+
+                <div>
+                    <label for="userSatisfaction">Satisfaction Level</label>
+                    <input type="range" id="userSatisfaction" name="userSatisfaction" min="1" max="10" value="5">
+                    <output for="userSatisfaction" id="satisfactionOutput">5</output>
+                </div>
+
+                <div>
+                    <label for="userFavoriteColor">Favorite Color</label>
+                    <input type="color" id="userFavoriteColor" name="userFavoriteColor" value="#2563eb">
+                </div>
+
+                <div>
+                    <label for="userCountry">Country</label>
+                    <select id="userCountry" name="userCountry">
+                        <option value="">Select Country</option>
+                        <optgroup label="North America">
+                            <option value="us">United States</option>
+                            <option value="ca">Canada</option>
+                            <option value="mx">Mexico</option>
+                        </optgroup>
+                        <optgroup label="Europe">
+                            <option value="uk">United Kingdom</option>
+                            <option value="fr">France</option>
+                            <option value="de">Germany</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="userSkills">Programming Skills</label>
+                    <input type="text" id="userSkills" name="userSkills" list="skillsList">
+                    <datalist id="skillsList">
+                        <option value="JavaScript">
+                        <option value="Python">
+                        <option value="Java">
+                        <option value="C++">
+                        <option value="Ruby">
+                    </datalist>
+                </div>
+
+                <div>
+                    <label for="userSearch">Skill Search</label>
+                    <input type="search" id="userSearch" name="userSearch">
+                </div>
+            </fieldset>
+
+            <!-- Additional Information -->
+            <fieldset>
+                <legend>Additional Information</legend>
+                
+                <div>
+                    <label for="userAvatar">Profile Picture</label>
+                    <input type="file" id="userAvatar" name="userAvatar" accept="image/*">
+                </div>
+
+                <div>
+                    <label for="userBio">Biography</label>
+                    <textarea id="userBio" name="userBio" rows="4" cols="50"></textarea>
+                </div>
+
+                <div>
+                    <fieldset>
+                        <legend>Interests *</legend>
+                        <div>
+                            <input type="checkbox" id="interestTech" name="userInterests" value="technology" required>
+                            <label for="interestTech">Technology</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="interestSports" name="userInterests" value="sports">
+                            <label for="interestSports">Sports</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="interestMusic" name="userInterests" value="music">
+                            <label for="interestMusic">Music</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="interestTravel" name="userInterests" value="travel">
+                            <label for="interestTravel">Travel</label>
+                        </div>
+                    </fieldset>
+                </div>
+
+                <div>
+                    <fieldset>
+                        <legend>Experience Level *</legend>
+                        <div>
+                            <input type="radio" id="expBeginner" name="userExperience" value="beginner" required>
+                            <label for="expBeginner">Beginner</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="expIntermediate" name="userExperience" value="intermediate">
+                            <label for="expIntermediate">Intermediate</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="expAdvanced" name="userExperience" value="advanced">
+                            <label for="expAdvanced">Advanced</label>
+                        </div>
+                    </fieldset>
+                </div>
+            </fieldset>
+
+            <!-- Hidden Fields -->
+            <input type="hidden" id="formVersion" name="formVersion" value="2.0">
+            <input type="hidden" id="userTimezone" name="userTimezone">
+
+            <!-- Action Buttons -->
+            <div>
+                <button type="submit">Save Profile</button>
+                <input type="reset" value="Clear Form">
+                <button type="button" id="cancelButton">Cancel</button>
+                <input type="button" value="Preview Profile" id="previewButton">
+                <input type="image" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTUgMTJIMTlNMTIgNUwxOSAxMkwxMiAxOSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K" alt="Submit Form" width="40" height="40">
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 User Profile System. All rights reserved.</p>
+    </footer>
+
+    
+</body>
+</html>
