@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     .diva{
+      border: 2px solid blue;
+      border-radius: 2px solid blue;
+      margin: 30px;
+      padding: 30px;
+      height: 250px;
+      width: 200px;
+      overflow: auto;
+      box-shadow: 5px 5px 10px gray;
+
+     }
+     .divb{
+      border: 2px solid blue;
+       border-radius: 1px solid black;
+      margin: 30px;
+      padding: 30px;
+      height: 250px;
+      width: 200px;
+      overflow: auto;
+      box-shadow: 5px 5px 10px gray;
+      
+     }
+     .divc{
+      border: 2px solid orange;
+       border-radius: 1px solid blue;
+      margin: 30px;
+      padding: 30px;
+      height: 250px;
+      width: 200px;
+      overflow: auto;
+      box-shadow: 5px 5px 10px black;
+      
+     }
+     .inline{
+         display: inline;
+     }
+     .blockDemo{
+        display: block;
+     }
+     .container{
+        display: flex;
+        flex-direction: row-reverse;
+     }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="diva"> 
+        <h2>Box A</h2>
+        <ul>
+            <li class="inline">Banana</li>
+            <li>Orange</li>
+            <li>Apple</li>
+        </ul>
+        
+       <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae perferendis id nulla porro! Quo non, a quam est illo voluptatum deserunt ipsam cum ducimus modi fugit quas maxime iusto blanditiis!
+
+       </p> 
+    </div>
+    
+    <div class="divb">
+        <h2>Box B</h2>
+         <ul>
+            <li>Tomato</li>
+            <li>Ananas</li>
+            <li>Mango</li>
+        </ul>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque ullam, dolore dolor sapiente molestiae cum, praesentium hic reprehenderit blanditiis perspiciatis tempora iure placeat cupiditate consequuntur temporibus illum. Officiis, est veniam!
+
+        </p>
+    </div>
+    
+    <div class="divc">
+        <h2>Box C</h2>
+        <ul>
+            <li>Tomato</li>
+            <li>Ananas</li>
+            <li>Mango</li>
+        </ul>
+       <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde iure possimus illum! Ipsum non quidem cum mollitia! Corrupti reprehenderit sint optio, iste quae natus nemo quidem, unde tempora dolores praesentium!
+        <a href="#" class="blockDemo">Home</a>
+         <a href="#" class="blockDemo">About</a>
+          <a href="#"class="blockDemo">Contact</a>
+        </p>
+    </div>
+    </div>
+</body>
+</html>
